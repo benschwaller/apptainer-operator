@@ -36,7 +36,7 @@ dev = [
     "ruff",
     "codespell",
     "pyright",
-    "charmlint>=0.3.0",
+    "charmlint~=0.3",
 
     # TiCS scan dependencies
     "flake8",
@@ -75,8 +75,8 @@ lint.extend-ignore = [
     "D409",
     "D413",
 ]
-lint.per-file-ignores = {"tests/*" = ["D100","D101","D102","D103","D104"]}
 extend-exclude = ["__pycache__", "*.egg_info"]
+lint.per-file-ignores = {"tests/*" = ["D100","D101","D102","D103","D104"]}
 
 [tool.ruff.lint.mccabe]
 max-complexity = 10
